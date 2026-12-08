@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+<rect opacity="0.16" width="50" height="50" rx="25" fill="white"/>
+<circle cx="20.4375" cy="14.4875" r="1.4875" fill="white"/>
+<circle cx="14.4875" cy="20.4377" r="1.4875" fill="white"/>
+<circle cx="28.9907" cy="14.4875" r="1.4875" fill="white"/>
+<circle cx="35.3125" cy="20.4377" r="1.4875" fill="white"/>
+<circle cx="35.3125" cy="27.8752" r="1.4875" fill="white"/>
+<circle cx="29.3625" cy="35.3127" r="1.4875" fill="white"/>
+<circle cx="20.4375" cy="35.3127" r="1.4875" fill="white"/>
+<circle cx="14.4875" cy="28.9904" r="1.4875" fill="white"/>
+<path d="M28.8046 35.3518H20.3262L13.7922 28.8178L35.421 20.432L28.8046 14.5249H20.3262L14.4191 20.432" stroke="white" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.4192 20.432L28.8046 14.5249L20.3262 35.3518L35.4211 28.2002" stroke="white" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.3262 14.5249L35.421 28.2002L28.8045 14.5249" stroke="white" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

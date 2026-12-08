@@ -1,0 +1,1115 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai&family=Roboto&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    width: 100%;
+    height: 100%;  
+    font-family: 'Almarai', sans-serif;
+}
+
+
+/* Start Header */
+
+.intro-lap {
+    position: relative;
+    background-color: #000;
+    width: 100%;
+    height: 2800px;
+}
+
+.intro-lap .laptop{
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/images-webp/laptop-image.webp);
+    background-repeat: no-repeat;
+    background-size: 200%;
+    background-position: center;
+}
+
+.pa{
+    position: absolute;
+}
+
+.pf{
+    position: fixed;
+}
+
+.intro .header {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(20px);
+    position:fixed;
+    z-index: 1000;
+    transition: height .7s ease-in-out;
+}
+
+.intro .header .header-logo .burger{ 
+    display: none;
+}
+
+.intro .header .header-logo{ 
+    width: 20%;
+    height: 70px;
+    margin-left: 50px;
+}
+
+.intro .header .header-logo a{
+    display: inline-flex;
+    width: 100%;
+    height: 100%;
+}
+
+ .intro .header .header-logo a img{
+    width: 100%;
+    height: 75%;
+    margin-top: 10px;
+    transition: all 0.3s ease-in-out;
+    object-fit: contain;
+}
+
+ .intro .header .header-nav{
+    direction: rtl;  
+    width: 70%;
+    height: 60px;
+}
+
+ .intro .header .header-nav ul {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ .intro .header .header-nav ul li{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 3%;
+    height: 50px;
+}
+
+.intro .header-nav ul a{
+    font-size: 1rem;
+    color: #fff;
+    font-weight: bolder;
+    text-decoration: none;
+ }
+
+.intro .header nav ul li a:hover{
+    color: #7b7bba;
+}
+
+.intro .header nav  ul a.call-nav{
+    font-size: 0.7rem;
+    color: #fff;
+    font-weight: bolder;
+    text-decoration: none;
+    background-color: #6365AE;
+    border-radius: 25px ;
+    padding: 15px 30px;
+}
+
+.intro .header nav ul .call-nav:hover{
+    background-color: #7b7bba;
+    color: #fff;
+}
+
+
+@media only screen and (max-width: 900px) {
+
+    .intro-lap {
+        position: relative;
+        background-color: #000;
+        width: 100%;
+        height: 2800px;
+    }
+
+    .intro .header {
+        height: 80px;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .intro .header .header-logo{
+        height: 80px;
+        width: 80%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 0px;
+    }
+
+    .intro .header .header-logo .logo{
+        width: 150px;
+        height: 70px;
+        margin-top: 0;
+        float: left;
+    }
+
+    .intro .header .header-logo a{
+        width: 150px;
+        height: 70px;
+    }
+    
+    .intro .header .header-logo .burger{ 
+        display: flex;
+        width: 35px;
+        height: 35px;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .intro .header .header-logo .burger:hover{
+        filter: invert(50%) sepia(100%) saturate(200%) hue-rotate(20deg);
+    }
+  
+    .intro .header .header-nav{  
+        display: none;
+        margin: auto;
+        width: 80%;
+    }
+   
+    .intro .header .header-nav ul {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+    }
+
+    .intro .header .header-nav ul li a{
+        width: 100px;
+        height: 50px;
+        text-align: center;
+        line-height: 50px;
+    }
+
+    .intro .header nav  ul a.call-nav{
+        margin-top: 5px;
+        margin-left: 12px;
+     }
+
+    .intro .header .header-nav ul li:hover{
+        border-radius: 50px;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+}
+
+
+
+/* End Header */
+
+
+/*  Start Section One  */
+.container1 {
+    position: absolute;
+    top: 0;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    margin-top: 125px;
+    color: #ffffff;
+}
+
+.container1 .content{
+    width: 60%;
+    height: 500px;
+    margin: auto;
+}   
+
+.container1 .image1 {
+    margin: auto;
+    width: 80px;
+    height: 80px;
+} 
+
+.container1 .image1 img {
+    width: 100%;
+    height: 100%;
+}
+
+.container1 .introduction h1{
+    margin: 1rem auto;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    opacity: 0;
+    animation: fade 800ms ease-in-out forwards;
+}
+
+@keyframes fade {
+    0%{
+        filter:blur(15px);
+        opacity: 0;
+    }
+    50%{
+        filter:blur(10px);
+        opacity: 0.9;
+    }
+    100%{
+        filter:blur(0px);
+        opacity: 1;
+    }
+}
+
+.container1 .phara h2{
+    text-align: center;
+    font-size: 2rem;
+    margin: auto;
+    line-height: 50px;
+    padding-bottom: 20px;
+    word-spacing: 5px;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.laptop-list{
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background-image: url(../images/images-webp/laptop-list.webp);
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*  End Section One  */
+
+/*  Start Rate Sections */
+.rate {
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    background-color: #000000;
+    position: relative;
+}
+
+/*  Start Section Two */
+.rate .container2{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+/* Start Intro Section */
+.rate .container2 .container2-intro{
+    position: relative;
+    width: 80%;
+    height: 100%;
+    margin: 2.5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /*background-image: radial-gradient(circle closest-side, #fff93dc9, rgba(239, 87, 199, 0));
+    background-size: 50%;*/
+}
+
+.rate .container2 .container2-intro .circles{
+    width: 80%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.rate .container2 .container2-intro .yellow-circle1{
+    position: absolute;
+    top: -75%;
+    left: 70%;
+    width: 40%;
+    height: 250%;
+    border-radius: 100%;
+    background: -webkit-radial-gradient(rgb(255, 255, 61),rgba(0,0,0,0.1),rgba(0,0,0,0.1));
+    opacity: 0.5;
+    z-index: 0;
+}
+
+.rate .container2 .container2-intro .yellow-circle2{
+    position: absolute;
+    top: -50%;
+    left: 0%;
+    width: 30%;
+    height: 200%;
+    border-radius: 100%;
+    background: -webkit-radial-gradient(rgb(255, 255, 61),rgba(0,0,0,0.1),rgba(0,0,0,0.1));
+    opacity: 0.4;
+}
+
+.rate .container2 .container2-intro .purple-circle1{
+    position: absolute;
+    top: 0%;
+    left: 20%;
+    width: 40%;
+    height: 250%;
+    border-radius: 100%;
+    background: -webkit-radial-gradient(rgb(158, 61, 255),rgba(0,0,0,0.1),rgba(0,0,0,0.1));
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.rate .container2 .container2-intro .motion-intro .span-1{
+    font-size: 1.8rem;
+    font-weight: 700;
+    color:#7b7bba;
+    line-height: 75px;
+}
+
+.rate .container2 .container2-intro .motion-intro .span-2{
+    font-size: 1.5rem;
+    color:#6365AE;
+    word-spacing: 5px;
+}
+
+
+.rate .container2 .container2-intro .motion-intro{
+    font-size: 1.5rem;
+    line-height: 50px; 
+    width: 100%;
+    white-space: normal;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+/* End Intro Section */
+
+/* Start Video Section */
+.rate .container2 .container2-video{
+    position: relative;
+    width: 80%;
+    height: 100%;
+    margin: 2.5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.rate .container2-video h2{
+    font-size: 3rem;
+    font-weight: 500;
+    color: #ffffff;
+    width: 100%;
+    height: 100%;
+    margin: 2rem 0;
+    text-align: right;
+}
+
+.rate .container2-video .content-video{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.rate .container2-video .content-video .laptop-video{
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+
+.rate .container2-video .content-video .box-video{
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 100%;
+    height: 85%;
+    z-index: 100;
+}
+
+.rate .container2-video .content-video .box-video .video{
+    margin: 0 auto;
+    width: 80%;
+    height: 100%;
+}
+
+.rate .container2-video .content-video .box-video .play-video{
+    position: absolute;
+    top: 42%;
+    left: 46%;
+    width: 50px;
+    height: 50px;
+    transition: filter 0.2s ease-in-out;
+}
+
+.rate .container2-video .content-video .box-video .player-controls{
+    position: absolute;
+    top: 80%;
+    left: 15%;
+    width: 70%;
+    height: 35px;
+    display: none;
+    justify-content: space-between;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s ease-in-out;
+}
+
+.rate .container2-video .content-video .box-video:hover .player-controls{
+    transform: translateY(-3px);
+    opacity: 1;
+}
+
+.rate .container2-video .content-video .box-video .play-video-control{
+    filter: invert(39%) sepia(86%) saturate(309%) hue-rotate(199deg) brightness(89%) contrast(90%);
+    cursor: pointer;
+}
+
+.rate .container2-video .content-video .box-video .play-video-control:hover{
+    filter: invert(94%) sepia(32%) saturate(4455%) hue-rotate(335deg) brightness(93%) contrast(105%);
+}
+
+.rate .container2-video .content-video .box-video .player-controls input[type='range']{
+    width: 20%;
+    transition: opacity 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.rate .container2 .video-scroll{
+    position: relative;
+    width: 50%;
+    height: 50px;
+    margin: 2rem 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 50px;
+    border: 3px solid #6365AE;
+    transition: border 0.3s ease-in-out;
+}
+
+.rate .container2 .video-scroll:hover{
+    border: 3px solid #f2cd18;
+    background: linear-gradient(235deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.rate .container2 .video-scroll .video-scroll-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    height: 50px;
+    margin: auto;
+}
+
+.rate .container2 .video-scroll img{
+    border-radius: 50px;
+    height: 2rem;
+    cursor: pointer;
+    filter: invert(39%) sepia(86%) saturate(309%) hue-rotate(199deg) brightness(89%) contrast(90%);
+    z-index: 100;
+}
+
+.rate .container2 .video-scroll img:hover{
+    background-color: rgba(0, 0, 0, 0.2);
+    filter: invert(50%) sepia(100%) saturate(2000%) hue-rotate(200deg);
+}
+
+.rate .container2 .video-scroll .video-title-box{
+    width: 70%;
+    height: 50px;
+    overflow: hidden;
+}
+
+.rate .container2 .video-scroll .video-title{
+    font-size: 1.2rem;
+    line-height: 50px;
+    margin: 0; 
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: #ffffff;
+    z-index: 100;
+    animation: title 10s linear infinite;
+}
+
+@keyframes title{
+    0%{
+        transform: translate(-150%,0);
+    }
+    100%{
+        transform: translate(200%,0);
+    }
+}
+
+@media only screen and (max-width: 900px) {
+
+    .rate .container2-video .content-video .box-video .play-video{
+        position: absolute;
+        top: 40%;
+        left: 44%;
+    }    
+
+    .rate .container2-video .content-video .box-video .player-controls{
+        height: 25px;
+    }
+
+    .rate .container2 .video-scroll{
+        width: 60%;
+    }
+
+}
+
+/* End Video Section */
+
+/* Start Story Section */
+.rate .container2 .container2-story{
+    position: relative;
+    width: 80%;
+    height: 100%;
+    margin: 2.5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.rate .container2 .container2-story h2{
+    font-size: 3rem;
+    font-weight: 500;
+    color: #ffffff;
+    width: 100%;
+    height: 100%;
+    margin: 2rem auto;
+    text-align: right;
+}
+
+.rate .container2-story .motion-story{
+    background-image: linear-gradient(rgba(0, 0, 0, .1), rgba(0, 0, 0, .3)), linear-gradient(10deg, #a11c7e, #2a4482);
+    width: 100%;
+    height: 500px;
+    border-radius: 25px;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;  
+    padding: 1rem;
+    overflow: auto;
+    cursor: pointer;
+}
+
+.rate .container2-story .motion-story::-webkit-scrollbar{
+    width: .4rem;
+    border-radius: .4rem;
+    background-color: #0005;
+}
+
+.rate .container2-story .motion-story::-webkit-scrollbar-thumb{
+    border-radius: .4rem;
+    background-color: #ffffff;
+}
+
+.rate .container2-story .motion-story p{
+    font-size: 1.5rem;
+    line-height: 50px; 
+    width: 80%;
+    margin: 3rem auto;
+    white-space: normal;
+    color: #ffffff;
+}
+/* End Story Section */
+
+/* Start View Section */
+.container2-view {
+    position: relative;
+    width: 80%;
+    height: 100%;
+    margin: 2.5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.container2-view .tools{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+ 
+.container2-view .tools .title-box{
+    width: 100%;
+    height: 100px;
+    margin-bottom: 1rem;
+    margin-top: 4rem;
+}
+
+.container2-view .title-box h2{
+    font-size: 3rem;
+    font-weight: 500;
+    color: #ffffff;
+    width: 100%;
+    height: 100%;
+    margin: 2rem auto;
+    text-align: right;
+}
+
+.container2-view .tools .content{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    row-gap: 50px;
+}
+
+.container2-view .tools .content .list{
+    width: 90%;
+    height: 100%;
+    margin: 0 auto;
+    border: 2px solid #ffffff;
+    background-color: #e6e6e6;
+    border-radius: 25px;
+}
+
+.container2-view .tools .content .list h1{
+    padding: 1rem;
+    color: #6365AE;
+}
+
+.container2-view .tools .content .list .box-img{
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+.container2-view .tools .content .list .box-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 25px;
+    object-fit: contain;
+}
+
+.container2-view .tools .content .list .box-img:hover img{
+    scale: 120%;
+    transition: scale 1s ease-in-out;
+}
+
+.container2-view .tools .content .list .info{
+    padding: 1rem;
+    color: #6365AE;
+}
+
+@media screen and (max-width:900px) {
+    .container2-view .tools .content{
+        grid-template-columns: 1fr;
+    }
+    .container2-view .tools .content .list{
+        width: 300px;
+        height: 100%;
+        margin: 0 auto;
+    }
+    .container2-view .title-box h1{
+        text-align: center;
+    }  
+}
+
+ /* End View Section */
+/*  End Section Two */
+
+
+/*  Start Section Three */
+.container3 {
+    width: 80%;
+    height: 100%;
+    margin: 6rem auto;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: no-wrap;
+}
+
+.container3 .services1{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 3rem 0;
+}
+
+.container3 .services1 .serv-img{
+    width: 500px;
+    height: 100%;
+    margin: 1rem 1rem;
+}
+
+.container3 .services1 .serv-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.container3 .services1 .serv-txt{
+    direction: rtl;
+    width: 40%;
+    height: auto; 
+}
+
+.container3 .services1 .serv-txt p,a{
+    color: red;
+}
+
+.container3 .services1 .serv-txt .serv-tit1{
+    font-size: 1.5rem;
+    color: orangered;
+}
+
+.container3 .services1 .serv-txt .serv-tit2{
+    font-size: 3rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin: 2rem 0;
+}
+
+.container3 .services1 .serv-txt .serv-tit3{
+    font-size: 1rem;
+    color: #c2c2c2;
+    line-height: 30px;
+}
+
+.container3 .services1 .serv-txt .serv-link{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    height: auto;
+    margin: 1rem 0;
+}
+
+.container3 .services1 .serv-txt .serv-link li{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.container3 .services1 .serv-txt .serv-link  i{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+.container3 .services1 .serv-txt .serv-link a{
+    text-decoration: none;
+    color: gray;
+    margin-left: 10px;
+}
+
+.container3 .services1 .serv-txt .serv-link a{
+    text-decoration: none;
+    color: gray;
+    margin-left: 10px;
+}
+
+.container3 .services1 .serv-txt .serv-but{
+    font-size: 1rem;
+    width: 150px;
+    height: 50px;
+    color: #fff;
+    font-weight: bolder;
+    text-decoration: none;
+    background-color: blueviolet;
+    border-radius: 25px ;
+    padding: 15px 30px;
+    cursor: pointer;
+}
+
+.container3 .services1 .serv-txt .serv-but a{
+    color: #fff;
+    text-decoration: none;
+}
+
+@media only screen and (max-width: 1000px) {
+    .container3 .services2{
+        flex-wrap: wrap-reverse;
+    }
+    .container3 .services1 .serv-txt{
+        width: 100%;
+        /*height: 600px;*/
+    }
+}
+
+/*  End Section Three */
+
+
+/*  Start Section Four */
+.vectornator {
+    position: relative;
+    height: 1000px;
+    width: 100%;
+    overflow: hidden;
+    margin: 2rem auto;
+}
+
+.vectornator .vectornator-text{
+    width: 80%;
+    margin: 0rem auto;
+}
+
+.vectornator h1 {
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+}
+
+.vectornator p {
+    font-size: 16px;
+    color: #c2c2c2;
+    text-align: center;
+    width: 70%;
+    margin: 2rem auto;
+}
+
+.vectornator .images-scroll{
+    width: 100%;
+    height: 600px;
+}
+
+.vectornator .images1 {
+    width: auto;
+    height: auto;
+    display: inline-flex;
+    position: absolute;
+    left: -40px;
+}
+
+.vectornator .images2 {
+    width: auto;
+    height: auto;
+    display: inline-flex;
+    position: absolute; 
+    padding-top: 350px;
+}
+
+.vectornator .image1{
+    margin-right: 10px;
+    margin-left: 10px;
+    width: 325px;
+    height: auto;
+}
+
+.vectornator img{
+    width: 100%;
+    height: 100%;
+}
+
+/*  End Section Four */
+
+
+/* Start Section Five */
+.rate .get-section {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: relative;
+    margin-top: 5rem;
+    padding-bottom: 5rem;
+}    
+
+.rate .get-section .get-container {
+    background-image: linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3)), linear-gradient(10deg, #a11c7e, #2a4482);
+    width: 80%;
+    height: 80%;
+    border-radius: 25px;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;  
+    padding: 1rem;
+}     
+
+.rate .get-section .get-container .get-img{
+    width: 50%;
+    height: 100%;
+}
+
+.rate .get-section .get-container .get-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.rate .get-section .get-container .get-text{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.rate .get-section .get-container .get-text h2{
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+}
+
+.rate .get-section .get-container .get-text p{
+    font-size: 1rem;
+    color: #c2c2c2;
+    margin-bottom: 2rem;
+}
+
+.rate .get-section .get-container .get-text button{
+    font-size: 0.7rem;
+    color: #fff;
+    font-weight: bolder;
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid #c2c2c2;
+    border-radius: 25px ;
+    padding: 1rem;
+    outline: none;
+    cursor: pointer;
+}
+ 
+.rate .get-section .get-container .get-text button:hover{
+    background-color: #7b7bba;
+}
+
+@media only screen and (max-width: 700px) {
+    .rate .get-section .get-container .get-img{
+        width: 70%;
+        height: 100%;
+    } 
+}
+
+/* End Section Five */
+
+/* Start Footer */
+footer{
+    direction: rtl;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    padding-top: 100px;
+}
+
+footer .container-footer{
+    width: 80%;
+    margin: 0 auto;
+}
+
+footer hr:nth-child(1) {
+    margin-bottom: 40px;
+}
+
+footer hr {
+    width: 75%;
+    margin: auto auto;
+    color: #fff;
+}
+
+footer .footer-list {
+    display: grid;
+    grid-template-columns: 16% 16% 16% 41%;
+    column-gap: 5%;
+    width: 100%;
+    margin: 0 auto; 
+}
+
+footer .footer-list div a{
+    display: block;
+   padding-bottom: 15px;
+   color: #fff;
+   opacity: 0.7;
+   text-decoration: none;
+   font-size: 14px;
+}
+
+footer .footer-list div .contact {
+    margin-top: -50px;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(0, 191, 216);
+}
+
+footer .footer-list div h2:nth-child(1) {
+    color: #fff;
+    padding-bottom: 25px;
+    font-size: 16px;
+    font-weight: 700;
+    opacity: 1;
+}
+
+footer .footer-list .social-media {
+    width: 100%;
+}
+
+footer .footer-list .social {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+footer .footer-list .social a{
+    margin-left: 1rem;
+}
+
+footer .end {
+    background-color: #000;
+    color: #fff;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .end p {
+    font-size: large;
+    color: #fff;
+}
+
+/* End Footer */
+
+/* Start ScrollUp */
+.scroll-up{
+    background-color: #c2c2c2;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    top: 70%;
+    right: 30px;
+    filter: invert(39%) sepia(86%) saturate(309%) hue-rotate(199deg) brightness(89%) contrast(90%);
+    z-index: 1000;
+    cursor: pointer;
+}
+.scroll-up{
+    border-radius: 50px;
+    border: 1px solid #c2c2c2;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.scroll-up:hover{
+    background-color: rgba(0, 0, 0, 0.2);
+    filter: invert(50%) sepia(100%) saturate(2000%) hue-rotate(200deg);
+}
+/* End ScrollUp */
